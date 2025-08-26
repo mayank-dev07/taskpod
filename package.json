@@ -1,0 +1,43 @@
+{
+  "name": "taskpod",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "ts-node src/worker.ts",
+    "background-worker": "ts-node src/backgroundWorker.ts",
+    "queue-worker": "ts-node src/queueWorker.ts",
+    "test:cache": "ts-node scripts/testCache.ts",
+    "test:helpers": "ts-node scripts/testHelpers.ts",
+    "test:api": "ts-node scripts/testWithAPI.ts",
+    "test:new-cache": "ts-node scripts/testNewCache.ts",
+    "monitor:queue": "ts-node scripts/monitorQueue.ts",
+    "addTestTask": "ts-node scripts/addTestTask.ts",
+    "getIncompleteJobs": "ts-node scripts/getIncompleteJobs.ts",
+    "updateZeros": "ts-node scripts/updateZeros.ts",
+    "findUsersWithoutGithubProfile": "ts-node scripts/findUsersWithoutGithubProfile.ts",
+    "findUsersWithZeroPointsAndGithubProfile": "ts-node scripts/findUsersWithZeroPointsAndGithubProfile.ts",
+    "clean:failedTasks": "ts-node scripts/cleanFailedTasks.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@prisma/client": "^5.22.0",
+    "@types/node": "^22.9.0",
+    "axios": "^1.7.7",
+    "bullmq": "^5.25.1",
+    "dotenv": "^16.4.5",
+    "ioredis": "^5.4.1",
+    "lru-cache": "^11.0.2",
+    "node-cron": "^3.0.3",
+    "node-fetch": "^3.3.2",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.6.3",
+    "winston": "^3.17.0"
+  },
+  "devDependencies": {
+    "@types/node-cron": "^3.0.11"
+  }
+}
